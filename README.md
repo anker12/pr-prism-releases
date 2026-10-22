@@ -16,3 +16,5 @@
 A lightweight desktop app (Tauri 2 + React + TypeScript) that tracks **open pull requests** across the GitHub
 repositories you choose, plus a **merged PR history** with post-merge check / deploy status. No hosted backend:
 the app talks to GitHub directly and keeps everything in local files.
+
+PR Prism is free. If it saves you time, you can [buy me a coffee](https://buymeacoffee.com/ankerleley).
